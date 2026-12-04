@@ -15,7 +15,7 @@ Por fim, executaram ransomware para criptografar os servidores. Antes da criptog
 ## 3. Mapeamento MITRE ATT&CK
 As técnicas identificadas foram organizadas e visualizadas no MITRE ATT&CK Navigator, permitindo representar os comportamentos do ataque dentro das diferentes táticas do framework.
 
-![Mapeamento das técnicas no MITRE ATT&CK Navigator] ()
+![Mapeamento das técnicas no MITRE ATT&CK Navigator] (Rede_de_Clnicas_Vida_Plena_fictcio_fevereiro_de_2026 (2).svg)
 
 ## 4. Impactos identificados
 A análise do cenário permite identificar impactos nos três pilares da segurança da informação:
