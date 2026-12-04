@@ -6,15 +6,21 @@ A atividade foi realizada em um laboratório educacional isolado, utilizando arq
 Foram realizados dois testes, alternando os mecanismos de proteção:
 - **Cenário 1:**  EDR ativado e antivírus desativado.
 - **Cenário 2:** Antivírus ativado e EDR desativado.
+
+
 ## Cenário 1 — EDR ativado
 Com o EDR ativado, a amostra foi executada e começou a realizar alterações em massa nos arquivos da pasta da loja.
 O mecanismo identificou o comportamento suspeito, gerou um alerta e encerrou o processo. Entretanto, quatro dos dez arquivos já haviam sido alterados antes da interrupção, enquanto os outros seis permaneceram intactos.
 **Resultado observado:** detecção comportamental e interrupção do processo, mas com alterações em parte dos arquivos antes da resposta.
+![Laboratório com EDR ativado](ransomware%20-%20EDR.png)
+
 ## Cenário 2 — Antivírus ativado
 No segundo teste, o antivírus estava ativado e o EDR desativado.
 Ao receber a amostra, o antivírus calculou sua impressão digital (SHA-256) e identificou uma correspondência na base de assinaturas, associada à identificação Ransom.TrancaLoja.A.
 A execução foi bloqueada antes que a amostra pudesse realizar alterações nos arquivos.
 **Resultado observado:** bloqueio preventivo da execução, mantendo os dez arquivos intactos.
+![Laboratório com antivírus ativado](ransomware%20-%20antiv%C3%ADrus.png)
+
 ## Comparação dos resultados
 | Característica | EDR | Antivírus |
 |---|---|---| 
