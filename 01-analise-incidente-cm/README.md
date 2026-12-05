@@ -60,7 +60,7 @@ O ataque pode ser dividido em quatro etapas, relacionadas a técnicas do MITRE A
 3. **Operação de ordens de pagamento** (T1657, *Financial Theft*): o grupo executou as transferências dentro do sistema.
 4. **Conversão em criptomoedas**, para dificultar o rastreio e a recuperação do dinheiro.
 
-![Técnicas do caso C&M no ATT&CK Navigator](attack-matriz.png)
+
 
 ### O que falhou
 O principal problema foi a ausência de controles suficientes para impedir que uma única credencial legítima fosse utilizada para executar operações de alto impacto.
