@@ -112,7 +112,9 @@ Como exercício complementar, utilizei inteligência artificial para elaborar um
 A partir do cenário, realizei o exercício de relacionar as etapas do ataque às técnicas correspondentes na matriz, consultando a documentação do MITRE ATT&CK para conferir os mapeamentos.
 Essa atividade permitiu reforçar meu entendimento sobre o funcionamento do framework e desenvolver maior familiaridade com a análise e a classificação de comportamentos de ameaças.
 
-
+>Análise de Cenário Fictício — Rede de Clínicas Vida Plena
+>Simulação de um incidente cibernético para praticar a identificação de etapas de um ataque e o mapeamento de técnicas e táticas com o MITRE ATT&CK.
+[Ver documentação da análise](analise-caso-ficticio.md)
 
 **Aprendizados**
 As atividades complementares ajudaram a aproximar os conceitos estudados da aplicação prática. O laboratório permitiu compreender melhor os mecanismos de detecção e monitoramento, enquanto o exercício com o ATT&CK Navigator fortaleceu minha capacidade de interpretar cenários de ataque e relacioná-los a técnicas conhecidas.
